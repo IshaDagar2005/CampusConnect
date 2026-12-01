@@ -5,5 +5,4 @@ __pycache__/
 campusconnect.db
 uploads/*
 !uploads/.gitkeep
-!.env.example
 .env.*

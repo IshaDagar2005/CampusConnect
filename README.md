@@ -88,11 +88,7 @@ CampusConnect satisfies all core principles specified in the synopsis:
    ```bash
    pip install -r requirements.txt
    ```
-3. Configure environment variables in `.env`:
-   ```bash
-   # Copy example if needed
-   cp .env.example .env
-   ```
+3. Configure environment variables in `.env` (`SECRET_KEY`, `DATABASE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `TELEGRAM_BOT_TOKEN`).
 4. Run the application:
    ```bash
    python app.py
